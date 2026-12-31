@@ -32,6 +32,134 @@
       "validator": "Validator",
       "updated_at": "2026-12-31 13:48:32 WIB",
       "group_key": "Amicabilis::bunga_blank"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0001.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0002.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0003.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0004.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0005.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0006.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0007.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0008.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0009.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0010.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0011.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0012.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0013.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0014.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0015.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
+    },
+    "Amicabilis/Amicabilis_bunga_natural_0016.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB",
+      "group_key": "Amicabilis::bunga_natural"
     }
   },
   "group_notes": {
@@ -40,6 +168,12 @@
       "quick_text": "",
       "validator": "Validator",
       "updated_at": "2026-12-31 13:48:32 WIB"
+    },
+    "Amicabilis::bunga_natural": {
+      "note": "",
+      "quick_text": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:38 WIB"
     }
   }
 }
