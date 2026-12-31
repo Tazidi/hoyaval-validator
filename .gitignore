@@ -1,0 +1,17 @@
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Local Python runtime, caches & local-only Windows scripts
+# (leading slash = hanya di root, BUKAN public/data/ atau public/static/)
+/data/
+/static/
+/build_manifest.py
+/start_validator.bat
+__pycache__/
+*.pyc
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db

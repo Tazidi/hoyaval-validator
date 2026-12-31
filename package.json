@@ -1,0 +1,9 @@
+{
+  "name": "hoyaval-validator-web",
+  "version": "2.0.0",
+  "private": true,
+  "description": "HoyaVal — Website Sistem Validator Grup 30 Spesies Hoya (GitHub + Vercel)",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
