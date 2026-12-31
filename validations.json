@@ -1,0 +1,45 @@
+{
+  "validator_name": "Validator",
+  "records": {
+    "Amicabilis/Amicabilis_bunga_blank_0013.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:32 WIB",
+      "group_key": "Amicabilis::bunga_blank"
+    },
+    "Amicabilis/Amicabilis_bunga_blank_0014.jpg": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:32 WIB",
+      "group_key": "Amicabilis::bunga_blank"
+    },
+    "Amicabilis/Amicabilis_bunga_blank_0015.png": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:32 WIB",
+      "group_key": "Amicabilis::bunga_blank"
+    },
+    "Amicabilis/Amicabilis_bunga_blank_0016.png": {
+      "status": "benar",
+      "correct_species": "Hoya amicabilis",
+      "note": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:32 WIB",
+      "group_key": "Amicabilis::bunga_blank"
+    }
+  },
+  "group_notes": {
+    "Amicabilis::bunga_blank": {
+      "note": "",
+      "quick_text": "",
+      "validator": "Validator",
+      "updated_at": "2026-12-31 13:48:32 WIB"
+    }
+  }
+}
